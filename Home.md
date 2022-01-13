@@ -16,6 +16,8 @@
 | [第八週](week8.md) | 第五章CPU |
 | [第九週](week9.md) | 第五章後半 |
 
+作業部分皆有參考同學的或課程範例並非原創
+
 ## 平時小作業
 [第三週課堂習題 ALU中的一條等式](https://github.com/ccccourse/co110a/issues/16#issuecomment-1012122430)
 
