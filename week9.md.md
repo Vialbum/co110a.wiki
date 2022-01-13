@@ -1,6 +1,8 @@
 # 第九週習題
 
-## Memory.hdl
+## Memory
+```
 
+```
 
-## Computer.hdl
+## Computer
