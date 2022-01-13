@@ -20,4 +20,4 @@
 [第三週課堂習題 ALU中的一條等式](https://github.com/ccccourse/co110a/issues/16#issuecomment-1012122430)
 
 ## 補充教材心得
-[心得]()
+[心得](add01.md)
