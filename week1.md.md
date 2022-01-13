@@ -11,6 +11,8 @@ CHIP Not {
     Nand(a = in, b = in, out = out);
 }
 ```
+![](https://cdn.discordapp.com/attachments/414753930711531522/931267512337858590/unknown.png)
+
 ## And
 ```
 CHIP And {
@@ -23,6 +25,8 @@ CHIP And {
     Not(in = nab, out = out);
 }
 ```
+![](https://cdn.discordapp.com/attachments/414753930711531522/931267537633706065/unknown.png)
+
 ## Or
 ```
 CHIP Or {
@@ -36,6 +40,8 @@ CHIP Or {
     Nand(a = nota, b = notb, out = out);
 }
 ```
+![](https://cdn.discordapp.com/attachments/414753930711531522/931267606328004669/unknown.png)
+
 ## Xor
 ```
 CHIP Xor {
@@ -50,6 +56,8 @@ CHIP Xor {
     And(a = a, b = nb, out = outb);
     Or(a = outa, b = outb, out = out);
 ```
+![](https://cdn.discordapp.com/attachments/414753930711531522/931267650489831444/unknown.png)
+
 ## Mux
 ```
 CHIP Mux {
@@ -63,6 +71,8 @@ CHIP Mux {
     And(a = b, b = sel, out = bandsel);
     Or(a = aandnsel, b = bandsel, out = out);
 ```
+![](https://cdn.discordapp.com/attachments/414753930711531522/931267713471496202/unknown.png)
+
 ## DMux
 ```
 CHIP DMux {
@@ -76,3 +86,4 @@ CHIP DMux {
     And(a = in, b = sel, out = b);
 }
 ```
+![](https://cdn.discordapp.com/attachments/414753930711531522/931267785798058046/unknown.png)
