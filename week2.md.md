@@ -26,7 +26,7 @@ CHIP Not16 {
     Not(in=in[15], out=out[15]);
 }
 ```
-
+![](https://cdn.discordapp.com/attachments/414753930711531522/931277670589800468/unknown.png)
 ## And16
 ```
 CHIP And16 {
@@ -53,7 +53,7 @@ CHIP And16 {
     And(a=a[15], b=b[15], out=out[15]);
 }
 ```
-
+![](https://cdn.discordapp.com/attachments/414753930711531522/931277670937952256/unknown.png)
 ## Or16
 ```
 CHIP Or16 {
@@ -80,6 +80,7 @@ CHIP Or16 {
     Or(a=a[15], b=b[15], out=out[15]);
 }
 ```
+![](https://cdn.discordapp.com/attachments/414753930711531522/931277671281872947/unknown.png)
 ## Mux16
 ```
 CHIP Mux16 {
@@ -106,7 +107,7 @@ CHIP Mux16 {
     Mux(a=a[15], b=b[15], sel=sel, out=out[15]);
 }
 ```
- 
+![](https://cdn.discordapp.com/attachments/414753930711531522/931277671659356252/unknown.png)
 ## Or8Way
 ```
 CHIP Or8Way {
@@ -124,7 +125,7 @@ CHIP Or8Way {
     Or(a=or5, b=or6, out=out);
 }
 ```
-
+![](https://cdn.discordapp.com/attachments/414753930711531522/931277671999107142/unknown.png)
 ## Mux4Way16
 ```
 CHIP Mux4Way16 {
@@ -138,7 +139,7 @@ CHIP Mux4Way16 {
     Mux16(a=mux1, b=mux2, sel=sel[1], out=out);
 }
 ```
-
+![](https://cdn.discordapp.com/attachments/414753930711531522/931277672468848681/unknown.png)
 ## Mux8Way16
 ```
 CHIP Mux8Way16 {
@@ -158,7 +159,7 @@ CHIP Mux8Way16 {
     Mux16(a=mux5, b=mux6, sel=sel[2], out=out);
 }
 ```
-
+![](https://cdn.discordapp.com/attachments/414753930711531522/931277672854741032/unknown.png)
 ## DMux4Way
 ```
 CHIP DMux4Way {
@@ -172,6 +173,7 @@ CHIP DMux4Way {
     DMux(in=dmux2, sel=sel[0], a=c, b=d);
 }
 ```
+![](https://cdn.discordapp.com/attachments/414753930711531522/931277673253195786/unknown.png)
 ## DMux8Way
 ```
 CHIP DMux8Way{
@@ -189,3 +191,4 @@ CHIP DMux8Way{
     DMux(in=dmux6, sel=sel[0], a=g, b=h);
 }
 ```
+![](https://cdn.discordapp.com/attachments/414753930711531522/931277673609707570/unknown.png)
