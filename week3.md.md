@@ -13,6 +13,7 @@ CHIP HalfAdder {
     Xor(a=a, b=b, out=sum);
 }
 ```
+![](https://cdn.discordapp.com/attachments/414753930711531522/931292760743497759/unknown.png)
 ## FullAdder
 ```
 CHIP FullAdder {
@@ -27,7 +28,7 @@ CHIP FullAdder {
     Or(a=abcarry, b=abccarry, out=carry);
 }
 ```
-
+![](https://cdn.discordapp.com/attachments/414753930711531522/931292761041301554/unknown.png)
 
 ## Adder16
 ```
@@ -55,7 +56,7 @@ CHIP Add16 {
    FullAdder(a=a[15], b=b[15], c=c14, sum=out[15], carry=c15);  
 }
 ```
-
+![](https://cdn.discordapp.com/attachments/414753930711531522/931292761376849982/unknown.png)
 ## Inc16
 ```
 CHIP Inc16 {
@@ -82,3 +83,4 @@ CHIP Inc16 {
     HalfAdder(a=in[15], b=c15, sum=out[15]);
 }
 ```
+![](https://cdn.discordapp.com/attachments/414753930711531522/931292761787863081/unknown.png)
