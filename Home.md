@@ -2,7 +2,7 @@
 
 有於本次有學校網路維修以及在googlemeet上課等情形，所以這次就不放上課程直播的連結。
 
-##nand2tetris 作業
+## nand2tetris 作業
 
 | 週次/習題連結| 標題 | 
 | :---: | :---: |
@@ -15,3 +15,6 @@
 | [第七週](week7.md) | 第四章 |
 | [第八週](week8.md) | 第五章CPU |
 | [第九週](week9.md) | 第五章後半 |
+
+##平時小作業
+[第三週課堂習題 ALU中的一條等式](https://github.com/ccccourse/co110a/issues/16#issuecomment-1012122430)
