@@ -192,3 +192,5 @@ CHIP DMux8Way{
 }
 ```
 ![](https://cdn.discordapp.com/attachments/414753930711531522/931277673609707570/unknown.png)
+
+![](https://cdn.discordapp.com/attachments/414753930711531522/931288438014099496/unknown.png)
