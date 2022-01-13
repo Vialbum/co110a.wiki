@@ -8,4 +8,4 @@
 * [第八週](week8.md)
 * [第九週](week9.md)
 * [補充教材心得](add01.md)
-* [平時小作業]
+* [平時小作業](https://github.com/ccccourse/co110a/issues/16#issuecomment-1012122430)
