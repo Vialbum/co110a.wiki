@@ -1,4 +1,6 @@
-# Not
+# 第一週習題
+
+## Not
 ```
 CHIP Not {
     IN in;
@@ -9,7 +11,7 @@ CHIP Not {
     Nand(a = in, b = in, out = out);
 }
 ```
-# And
+## And
 ```
 CHIP And {
     IN a, b;
@@ -21,7 +23,7 @@ CHIP And {
     Not(in = nab, out = out);
 }
 ```
-# Or
-# Xor
-# Mux
-# DMux
+## Or
+## Xor
+## Mux
+## DMux
