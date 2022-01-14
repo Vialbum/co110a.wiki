@@ -1,2 +1,2 @@
-參考資料(習題程式碼來源)
+參考資料
 * [nand2tetris](https://www.nand2tetris.org/)
