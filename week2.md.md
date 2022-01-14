@@ -193,4 +193,6 @@ CHIP DMux8Way{
 ```
 ![](https://cdn.discordapp.com/attachments/414753930711531522/931277673609707570/unknown.png)
 
+## 迪摩根定二定理證明
+
 ![](https://cdn.discordapp.com/attachments/414753930711531522/931288438014099496/unknown.png)
