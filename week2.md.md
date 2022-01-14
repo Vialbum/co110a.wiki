@@ -196,3 +196,7 @@ CHIP DMux8Way{
 ## 迪摩根定二定理證明
 
 ![](https://cdn.discordapp.com/attachments/414753930711531522/931288438014099496/unknown.png)
+
+## 七段顯示器(學號末兩碼47%7=5:f)
+
+![](https://cdn.discordapp.com/attachments/414753930711531522/931363817340956682/unknown.png)
