@@ -12,7 +12,7 @@ CHIP Bit {
     DFF(in=mux1, out=outs, out=out);
 }
 ```
-
+![](https://cdn.discordapp.com/attachments/414753930711531522/931346898827231252/unknown.png)
 ## Register
 ```
 CHIP Register {
@@ -39,7 +39,7 @@ CHIP Register {
     Bit(in=in[15], load=load, out=out[15]);
 }
 ```
-
+![](https://cdn.discordapp.com/attachments/414753930711531522/931346899271819304/unknown.png)
 ## RAM8
 ```
 CHIP RAM8 {
@@ -60,3 +60,4 @@ CHIP RAM8 {
     Mux8Way16(a=r0, b=r1, c=r2, d=r3, e=r4, f=r5, g=r6, h=r7, sel=address, out=out);
 }
 ```
+![](https://cdn.discordapp.com/attachments/414753930711531522/931346899657715752/unknown.png)
